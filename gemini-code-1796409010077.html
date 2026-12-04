@@ -1,0 +1,1993 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>清邁 5 日慢旅手冊｜母女專屬旅遊指南</title>
+  <style>
+    :root {
+      --bg-cream: #F6F3EB;
+      --card-bg: #FFFFFF;
+      --forest-green: #2C5530;
+      --forest-dark: #1B381E;
+      --forest-light: #E8F0E8;
+      --teak-brown: #6B4423;
+      --gold-accent: #C59B27;
+      --gold-light: #FDF8E7;
+      --text-main: #2A2A2A;
+      --text-muted: #5C5C5C;
+      --border-soft: #E2DDD2;
+      --alert-red: #B83A2D;
+      --alert-bg: #FDF2F0;
+      --map-blue: #1E6B52;
+      --base-font: 16px;
+    }
+
+    body.elder-mode {
+      --base-font: 20px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang TC", "Microsoft JhengHei", sans-serif;
+      background-color: var(--bg-cream);
+      background-image:
+        radial-gradient(circle at 12% 18%, rgba(44, 85, 48, 0.08) 0%, transparent 42%),
+        radial-gradient(circle at 88% 75%, rgba(197, 155, 39, 0.11) 0%, transparent 45%),
+        url("data:image/svg+xml,%3Csvg width='64' height='64' viewBox='0 0 64 64' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg stroke='%232C5530' stroke-width='0.65' stroke-opacity='0.075'%3E%3Cpath d='M32 0L64 32L32 64L0 32Z'/%3E%3Ccircle cx='32' cy='32' r='9'/%3E%3Ccircle cx='32' cy='32' r='2' fill='%23C59B27' fill-opacity='0.18'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+      background-attachment: fixed;
+      color: var(--text-main);
+      font-size: var(--base-font);
+      line-height: 1.65;
+      padding-bottom: 60px;
+      transition: font-size 0.2s ease;
+    }
+
+    /* Header 頂部深森林綠橫幅＋金色／淺綠圓點裝飾圖騰 */
+    header {
+      background-color: var(--forest-green);
+      background-image:
+        radial-gradient(rgba(197, 155, 39, 0.26) 1.5px, transparent 1.5px),
+        radial-gradient(rgba(255, 255, 255, 0.12) 1px, transparent 1px),
+        linear-gradient(135deg, #2F5C34 0%, #1B381E 100%);
+      background-size: 26px 26px, 13px 13px, 100% 100%;
+      background-position: 0 0, 6px 6px, 0 0;
+      color: #FFFFFF;
+      padding: 20px 16px 16px;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      box-shadow: 0 4px 14px rgba(27, 56, 30, 0.25);
+      border-bottom: 3px solid var(--gold-accent);
+    }
+
+    .header-top {
+      max-width: 820px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .title-group {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .lanna-emblem {
+      width: 42px;
+      height: 42px;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.12);
+      border: 1.5px solid rgba(197, 155, 39, 0.7);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.18);
+    }
+
+    .title-group h1 {
+      font-size: 1.3em;
+      font-weight: 700;
+      letter-spacing: 0.5px;
+      text-shadow: 0 1px 3px rgba(0,0,0,0.25);
+    }
+
+    .title-group p {
+      font-size: 0.82em;
+      color: #E2EFE3;
+      margin-top: 2px;
+    }
+
+    .font-toggle-btn {
+      background-color: var(--gold-accent);
+      color: #1F1A0E;
+      border: none;
+      border-radius: 999px;
+      padding: 8px 13px;
+      font-size: 0.82em;
+      font-weight: 700;
+      cursor: pointer;
+      white-space: nowrap;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.22);
+    }
+
+    .font-toggle-btn:active {
+      transform: scale(0.97);
+    }
+
+    /* Main Nav Tabs (5 tabs) */
+    .main-nav {
+      max-width: 820px;
+      margin: 12px auto 0;
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 5px;
+    }
+
+    .nav-btn {
+      background: rgba(255, 255, 255, 0.14);
+      backdrop-filter: blur(4px);
+      color: #FFFFFF;
+      border: 1px solid rgba(255, 255, 255, 0.28);
+      border-radius: 10px;
+      padding: 8px 2px;
+      font-size: 0.8em;
+      font-weight: 600;
+      cursor: pointer;
+      text-align: center;
+      transition: all 0.2s;
+    }
+
+    .nav-btn.active {
+      background: #FFFFFF;
+      color: var(--forest-green);
+      font-weight: 700;
+      border-color: #FFFFFF;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+    }
+
+    /* Container */
+    main {
+      max-width: 820px;
+      margin: 18px auto 0;
+      padding: 0 14px;
+    }
+
+    .tab-section {
+      display: none;
+    }
+
+    .tab-section.active {
+      display: block;
+      animation: fadeIn 0.25s ease;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(4px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* Trip Memo Card (Editable Hotel & Flight) */
+    .memo-card {
+      background: var(--card-bg);
+      border: 1.5px solid #C5D8C6;
+      border-radius: 14px;
+      padding: 14px 16px;
+      margin-bottom: 14px;
+      box-shadow: 0 2px 8px rgba(44, 85, 48, 0.06);
+    }
+
+    .memo-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      cursor: pointer;
+      font-weight: 700;
+      color: var(--forest-green);
+      font-size: 1.02em;
+    }
+
+    .memo-body {
+      display: none;
+      margin-top: 12px;
+      padding-top: 12px;
+      border-top: 1px dashed var(--border-soft);
+    }
+
+    .memo-card.open .memo-body {
+      display: block;
+    }
+
+    .memo-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+    }
+
+    .memo-field {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .memo-field.full {
+      grid-column: 1 / -1;
+    }
+
+    .memo-field label {
+      font-size: 0.84em;
+      font-weight: 700;
+      color: var(--teak-brown);
+    }
+
+    .memo-field input {
+      padding: 9px 11px;
+      border: 1.5px solid var(--border-soft);
+      border-radius: 8px;
+      font-size: 0.95em;
+      background: #FAF9F5;
+      color: var(--text-main);
+    }
+
+    .memo-field input:focus {
+      outline: none;
+      border-color: var(--forest-green);
+      background: #FFFFFF;
+    }
+
+    .memo-actions {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-top: 10px;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .save-memo-btn {
+      background: var(--forest-green);
+      color: #FFFFFF;
+      border: none;
+      padding: 8px 16px;
+      border-radius: 8px;
+      font-weight: 700;
+      font-size: 0.9em;
+      cursor: pointer;
+    }
+
+    .memo-status {
+      font-size: 0.85em;
+      color: var(--forest-green);
+      font-weight: 600;
+    }
+
+    /* Google Map Button */
+    .map-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      margin-top: 8px;
+      background: #EDF5F1;
+      color: var(--map-blue);
+      border: 1px solid #B7D8CA;
+      padding: 5px 11px;
+      border-radius: 8px;
+      font-size: 0.85em;
+      font-weight: 700;
+      text-decoration: none;
+      transition: background 0.15s;
+    }
+
+    .map-btn:hover {
+      background: #DCEEE5;
+    }
+
+    /* Day Selector Pills */
+    .day-bar {
+      display: flex;
+      gap: 8px;
+      overflow-x: auto;
+      padding-bottom: 8px;
+      margin-bottom: 12px;
+      scrollbar-width: none;
+    }
+    .day-bar::-webkit-scrollbar { display: none; }
+
+    .day-pill {
+      background: var(--card-bg);
+      border: 1.5px solid var(--border-soft);
+      color: var(--teak-brown);
+      border-radius: 12px;
+      padding: 8px 14px;
+      font-size: 0.9em;
+      font-weight: 700;
+      cursor: pointer;
+      white-space: nowrap;
+      flex-shrink: 0;
+      box-shadow: 0 1px 4px rgba(0,0,0,0.04);
+    }
+
+    .day-pill.active {
+      background: var(--teak-brown);
+      color: #FFFFFF;
+      border-color: var(--teak-brown);
+    }
+
+    .day-controls {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 14px;
+      font-size: 0.88em;
+      color: var(--text-muted);
+    }
+
+    .expand-all-btn {
+      background: var(--forest-light);
+      color: var(--forest-green);
+      border: 1px solid #C5D8C6;
+      padding: 6px 12px;
+      border-radius: 8px;
+      font-weight: 600;
+      cursor: pointer;
+      font-size: 0.95em;
+    }
+
+    /* Day Card */
+    .day-card {
+      background: var(--card-bg);
+      border-radius: 16px;
+      border: 1px solid var(--border-soft);
+      padding: 18px;
+      margin-bottom: 18px;
+      box-shadow: 0 3px 10px rgba(0,0,0,0.05);
+    }
+
+    .day-card.hidden-day {
+      display: none;
+    }
+
+    .day-header {
+      border-bottom: 2px solid var(--forest-light);
+      padding-bottom: 10px;
+      margin-bottom: 14px;
+    }
+
+    .day-badge {
+      display: inline-block;
+      background: var(--forest-green);
+      color: #fff;
+      font-size: 0.8em;
+      font-weight: 700;
+      padding: 3px 10px;
+      border-radius: 6px;
+      margin-bottom: 6px;
+    }
+
+    .day-title {
+      font-size: 1.2em;
+      font-weight: 700;
+      color: var(--teak-brown);
+    }
+
+    /* Timeline Accordion */
+    .timeline-item {
+      border-left: 3px solid var(--gold-accent);
+      padding-left: 14px;
+      margin-left: 6px;
+      margin-bottom: 14px;
+      position: relative;
+    }
+
+    .timeline-item::before {
+      content: "";
+      width: 11px;
+      height: 11px;
+      background: var(--gold-accent);
+      border-radius: 50%;
+      position: absolute;
+      left: -7px;
+      top: 6px;
+    }
+
+    .spot-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      cursor: pointer;
+      padding: 4px 0;
+      gap: 8px;
+    }
+
+    .spot-name {
+      font-weight: 700;
+      font-size: 1.05em;
+      color: var(--text-main);
+    }
+
+    .tag-temple {
+      display: inline-block;
+      background: var(--alert-bg);
+      color: var(--alert-red);
+      border: 1px solid #E8C0BC;
+      font-size: 0.75em;
+      padding: 1px 7px;
+      border-radius: 6px;
+      margin-left: 6px;
+      vertical-align: middle;
+    }
+
+    .tag-free {
+      display: inline-block;
+      background: var(--gold-light);
+      color: #8A6608;
+      border: 1px solid #E6D08A;
+      font-size: 0.75em;
+      padding: 1px 7px;
+      border-radius: 6px;
+      margin-left: 6px;
+      vertical-align: middle;
+    }
+
+    .chevron {
+      color: var(--text-muted);
+      font-size: 0.85em;
+      transition: transform 0.2s;
+    }
+
+    .timeline-item.open .chevron {
+      transform: rotate(180deg);
+    }
+
+    .spot-detail {
+      display: none;
+      margin-top: 6px;
+      background: #FAF9F5;
+      padding: 10px 12px;
+      border-radius: 10px;
+      font-size: 0.94em;
+      color: var(--text-muted);
+    }
+
+    .timeline-item.open .spot-detail {
+      display: block;
+    }
+
+    /* Meals Box */
+    .meals-box {
+      background: var(--forest-light);
+      border-radius: 12px;
+      padding: 12px 14px;
+      margin-top: 14px;
+      font-size: 0.92em;
+    }
+
+    .meals-box p {
+      margin-bottom: 4px;
+    }
+
+    .meals-box p:last-child {
+      margin-bottom: 0;
+    }
+
+    .self-meal-link {
+      display: inline-block;
+      margin-top: 6px;
+      background: var(--teak-brown);
+      color: #fff;
+      padding: 5px 12px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-size: 0.88em;
+      font-weight: 600;
+      cursor: pointer;
+      border: none;
+    }
+
+    /* Free time callout */
+    .free-banner {
+      background: var(--gold-light);
+      border: 1.5px solid #E3C878;
+      border-radius: 12px;
+      padding: 12px 14px;
+      margin-bottom: 16px;
+      font-size: 0.93em;
+      box-shadow: 0 2px 6px rgba(197, 155, 39, 0.08);
+    }
+
+    .free-banner strong {
+      color: var(--teak-brown);
+    }
+
+    /* Checklist Styles */
+    .progress-card {
+      background: var(--card-bg);
+      border-radius: 14px;
+      padding: 16px;
+      border: 1px solid var(--border-soft);
+      margin-bottom: 16px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+    }
+
+    .progress-top {
+      display: flex;
+      justify-content: space-between;
+      font-weight: 700;
+      margin-bottom: 8px;
+      color: var(--forest-green);
+    }
+
+    .progress-bar-bg {
+      height: 12px;
+      background: #E5E2D9;
+      border-radius: 999px;
+      overflow: hidden;
+    }
+
+    .progress-bar-fill {
+      height: 100%;
+      background: var(--forest-green);
+      width: 0%;
+      transition: width 0.3s ease;
+    }
+
+    .checklist-group {
+      background: var(--card-bg);
+      border-radius: 14px;
+      padding: 16px;
+      border: 1px solid var(--border-soft);
+      margin-bottom: 16px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+    }
+
+    .checklist-group h3 {
+      color: var(--teak-brown);
+      font-size: 1.1em;
+      margin-bottom: 12px;
+      padding-bottom: 6px;
+      border-bottom: 1.5px solid var(--border-soft);
+    }
+
+    .check-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      padding: 10px 6px;
+      border-bottom: 1px dashed #ECE8DF;
+      cursor: pointer;
+    }
+
+    .check-item:last-child {
+      border-bottom: none;
+    }
+
+    .check-item input[type="checkbox"] {
+      width: 22px;
+      height: 22px;
+      margin-top: 3px;
+      accent-color: var(--forest-green);
+      flex-shrink: 0;
+      cursor: pointer;
+    }
+
+    .check-text {
+      flex: 1;
+    }
+
+    .check-item.checked .check-label {
+      text-decoration: line-through;
+      color: #999999;
+    }
+
+    .check-sub {
+      display: block;
+      font-size: 0.85em;
+      color: var(--text-muted);
+      margin-top: 2px;
+    }
+
+    .inline-link {
+      color: var(--forest-green);
+      font-weight: 700;
+      text-decoration: underline;
+    }
+
+    .reset-btn {
+      background: none;
+      border: 1px solid #CCC;
+      color: var(--text-muted);
+      padding: 6px 12px;
+      border-radius: 8px;
+      font-size: 0.85em;
+      cursor: pointer;
+      margin-top: 8px;
+    }
+
+    /* Food & Massage Filter */
+    .filter-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 14px;
+    }
+
+    .filter-btn {
+      background: var(--card-bg);
+      border: 1.5px solid var(--border-soft);
+      padding: 7px 14px;
+      border-radius: 999px;
+      font-size: 0.88em;
+      font-weight: 600;
+      cursor: pointer;
+      color: var(--text-main);
+    }
+
+    .filter-btn.active {
+      background: var(--forest-green);
+      color: #fff;
+      border-color: var(--forest-green);
+    }
+
+    .place-card {
+      background: var(--card-bg);
+      border: 1px solid var(--border-soft);
+      border-radius: 14px;
+      padding: 16px;
+      margin-bottom: 14px;
+      position: relative;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+    }
+
+    .place-card.hidden-place {
+      display: none;
+    }
+
+    .place-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 10px;
+    }
+
+    .place-title {
+      font-weight: 700;
+      font-size: 1.08em;
+      color: var(--teak-brown);
+    }
+
+    .fav-btn {
+      background: #FFF5F5;
+      border: 1px solid #F0CACA;
+      border-radius: 8px;
+      padding: 4px 10px;
+      font-size: 0.85em;
+      cursor: pointer;
+      color: #C93B3B;
+      white-space: nowrap;
+    }
+
+    .fav-btn.saved {
+      background: #C93B3B;
+      color: #FFFFFF;
+      border-color: #C93B3B;
+    }
+
+    .place-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin: 8px 0;
+      font-size: 0.82em;
+    }
+
+    .meta-pill {
+      background: var(--forest-light);
+      color: var(--forest-green);
+      padding: 2px 9px;
+      border-radius: 6px;
+      font-weight: 600;
+    }
+
+    .meta-price {
+      background: var(--gold-light);
+      color: #7D5B04;
+      padding: 2px 9px;
+      border-radius: 6px;
+      font-weight: 600;
+    }
+
+    .place-desc {
+      font-size: 0.93em;
+      color: var(--text-main);
+      margin-bottom: 6px;
+    }
+
+    .place-tip {
+      font-size: 0.86em;
+      color: var(--text-muted);
+      background: #F9F8F4;
+      padding: 7px 10px;
+      border-radius: 8px;
+    }
+
+    /* Info & Exchange Guide */
+    .info-card {
+      background: var(--card-bg);
+      border: 1px solid var(--border-soft);
+      border-radius: 14px;
+      padding: 18px;
+      margin-bottom: 16px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+    }
+
+    .info-card h3 {
+      color: var(--forest-green);
+      font-size: 1.12em;
+      margin-bottom: 10px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .calc-box {
+      background: var(--forest-light);
+      padding: 14px;
+      border-radius: 12px;
+      margin: 12px 0;
+    }
+
+    .calc-row {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-top: 8px;
+      flex-wrap: wrap;
+    }
+
+    .calc-input {
+      padding: 10px 12px;
+      border: 1.5px solid #B5CBB7;
+      border-radius: 8px;
+      font-size: 1.05em;
+      width: 150px;
+      font-weight: 700;
+    }
+
+    .budget-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 10px;
+      font-size: 0.92em;
+    }
+
+    .budget-table th, .budget-table td {
+      border: 1px solid var(--border-soft);
+      padding: 9px 10px;
+      text-align: left;
+    }
+
+    .budget-table th {
+      background: #F2EFE7;
+      color: var(--teak-brown);
+    }
+
+    .tip-taboo-box {
+      background: var(--gold-light);
+      border: 1.5px solid #E3C878;
+      border-radius: 12px;
+      padding: 14px;
+      margin-top: 14px;
+    }
+
+    .tip-taboo-box h4 {
+      color: var(--teak-brown);
+      margin-bottom: 8px;
+      font-size: 1.02em;
+    }
+
+    .alert-card {
+      background: var(--alert-bg);
+      border: 1.5px solid #E5B9B3;
+      border-radius: 14px;
+      padding: 16px;
+      margin-bottom: 16px;
+    }
+
+    .alert-card h3 {
+      color: var(--alert-red);
+      margin-bottom: 8px;
+      font-size: 1.08em;
+    }
+
+    .info-list {
+      padding-left: 20px;
+    }
+
+    .info-list li {
+      margin-bottom: 8px;
+    }
+
+    /* Thai Phrasebook Cards */
+    .thai-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+      gap: 12px;
+    }
+
+    .thai-card {
+      background: var(--card-bg);
+      border: 1.5px solid var(--border-soft);
+      border-radius: 14px;
+      padding: 16px;
+      cursor: pointer;
+      transition: transform 0.15s, border-color 0.15s;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .thai-card:hover {
+      border-color: var(--forest-green);
+      transform: translateY(-2px);
+    }
+
+    .thai-card-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 8px;
+      margin-bottom: 6px;
+    }
+
+    .thai-meaning {
+      font-weight: 700;
+      color: var(--teak-brown);
+      font-size: 1.05em;
+    }
+
+    .speak-btn {
+      background: var(--forest-light);
+      color: var(--forest-green);
+      border: 1.5px solid #B5CBB7;
+      border-radius: 999px;
+      padding: 4px 11px;
+      font-size: 0.82em;
+      font-weight: 700;
+      cursor: pointer;
+      white-space: nowrap;
+      flex-shrink: 0;
+      transition: background 0.15s, transform 0.1s;
+    }
+
+    .speak-btn:hover {
+      background: #D6E7D7;
+    }
+
+    .speak-btn:active, .speak-btn.speaking {
+      background: var(--forest-green);
+      color: #FFFFFF;
+      transform: scale(0.96);
+    }
+
+    .thai-script {
+      font-size: 1.45em;
+      font-weight: 700;
+      color: var(--forest-green);
+      margin-bottom: 6px;
+      line-height: 1.35;
+    }
+
+    .thai-pronounce {
+      font-size: 0.9em;
+      color: var(--text-muted);
+      background: #F9F8F4;
+      padding: 4px 8px;
+      border-radius: 6px;
+      display: inline-block;
+    }
+
+    /* Fullscreen Thai Show Modal */
+    .thai-modal {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(27, 56, 30, 0.92);
+      z-index: 999;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+
+    .thai-modal.active {
+      display: flex;
+    }
+
+    .thai-modal-box {
+      background: #FFFFFF;
+      border-radius: 20px;
+      padding: 28px 22px;
+      max-width: 520px;
+      width: 100%;
+      text-align: center;
+      border: 3px solid var(--gold-accent);
+    }
+
+    .thai-modal-meaning {
+      font-size: 1.25em;
+      font-weight: 700;
+      color: var(--teak-brown);
+      margin-bottom: 14px;
+    }
+
+    .thai-modal-script {
+      font-size: 2.3em;
+      font-weight: 700;
+      color: var(--forest-green);
+      line-height: 1.4;
+      margin-bottom: 14px;
+    }
+
+    .thai-modal-pronounce {
+      font-size: 1.15em;
+      color: var(--text-muted);
+      margin-bottom: 20px;
+    }
+
+    .modal-btn-row {
+      display: flex;
+      justify-content: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .modal-speak-btn {
+      background: var(--gold-accent);
+      color: #1F1A0E;
+      border: none;
+      padding: 10px 22px;
+      border-radius: 999px;
+      font-size: 1em;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .close-modal-btn {
+      background: var(--forest-green);
+      color: #FFFFFF;
+      border: none;
+      padding: 10px 24px;
+      border-radius: 999px;
+      font-size: 1em;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    @media (max-width: 560px) {
+      .nav-btn { font-size: 0.76em; padding: 8px 1px; }
+      .header-top { align-items: flex-start; }
+      .lanna-emblem { width: 38px; height: 38px; }
+      .memo-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="header-top">
+    <div class="title-group">
+      <div class="lanna-emblem" aria-hidden="true">
+        <svg width="26" height="26" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="14" cy="14" r="11" stroke="#E8C86B" stroke-width="1.4" stroke-dasharray="2 2.5"/>
+          <path d="M14 4L16.5 11.5L24 14L16.5 16.5L14 24L11.5 16.5L4 14L11.5 11.5L14 4Z" fill="#E8C86B"/>
+          <circle cx="14" cy="14" r="2.2" fill="#1B381E"/>
+        </svg>
+      </div>
+      <div>
+        <h1>清邁 5 日慢旅手冊</h1>
+        <p>2027/01/10 – 01/14｜長榮直飛・母女專屬指南</p>
+      </div>
+    </div>
+    <button class="font-toggle-btn" id="fontToggleBtn" onclick="toggleElderMode()">🔍 切換長輩大字</button>
+  </div>
+  <nav class="main-nav">
+    <button class="nav-btn active" onclick="switchMainTab('itinerary', this)">📅 每日行程</button>
+    <button class="nav-btn" onclick="switchMainTab('checklist', this)">🧳 行李網卡</button>
+    <button class="nav-btn" onclick="switchMainTab('food', this)">🍜 美食地圖</button>
+    <button class="nav-btn" onclick="switchMainTab('thai', this)">🗣️ 泰語手指書</button>
+    <button class="nav-btn" onclick="switchMainTab('guide', this)">💴 小費叫車</button>
+  </nav>
+</header>
+
+<main>
+  <!-- TAB 1: ITINERARY -->
+  <section id="tab-itinerary" class="tab-section active">
+    <div class="memo-card" id="memoCard">
+      <div class="memo-header" onclick="toggleMemoCard()">
+        <span>🏨 我們的清邁飯店＆航班備忘卡（點擊填寫／查看）</span>
+        <span>▼</span>
+      </div>
+      <div class="memo-body">
+        <p style="font-size:0.86em; color:var(--text-muted); margin-bottom:10px;">拿到旅行社行前說明會資料後可填在這裡（自動存檔在手機裡），搭車時直接秀飯店英文地址給司機看！</p>
+        <div class="memo-grid">
+          <div class="memo-field">
+            <label>🏨 入住飯店名稱（連住 4 晚）</label>
+            <input type="text" id="memoHotel" placeholder="例：Brique Hotel Chiang Mai" />
+          </div>
+          <div class="memo-field">
+            <label>📞 領隊姓名＆聯絡電話</label>
+            <input type="text" id="memoLeader" placeholder="例：王領隊 0912-345-678" />
+          </div>
+          <div class="memo-field full">
+            <label>📍 飯店英文地址（給 Grab 司機或填 TDAC 入境卡用）</label>
+            <input type="text" id="memoAddress" placeholder="貼上行前資料裡的飯店英文地址" />
+          </div>
+          <div class="memo-field">
+            <label>🛫 去程長榮航班＆集合時間</label>
+            <input type="text" id="memoFlightOut" placeholder="例：BR257 07:20 桃園出發" />
+          </div>
+          <div class="memo-field">
+            <label>🛬 回程長榮航班＆起飛時間</label>
+            <input type="text" id="memoFlightIn" placeholder="例：BR258 11:30 清邁起飛" />
+          </div>
+        </div>
+        <div class="memo-actions">
+          <button class="save-memo-btn" onclick="saveMemo()">💾 儲存到手機</button>
+          <span class="memo-status" id="memoStatus"></span>
+        </div>
+      </div>
+    </div>
+
+    <div class="free-banner">
+      <strong>💡 自由活動黃金時段：</strong><br>
+      ① <strong>D1（1/10 週日）晚間</strong>：清邁夜市＆阿努善夜市（自理晚餐＋換匯）<br>
+      ② <strong>D2（1/11 週一）晚間</strong>：回飯店後自由時間（可去平價按腳）<br>
+      ③ <strong>D3（1/12 週二）傍晚至晚間</strong>：尼曼商圈 One Nimman（自理晚餐＋文青逛街按摩）
+    </div>
+
+    <div class="day-bar">
+      <button class="day-pill active" onclick="filterDay('all', this)">全部 5 天</button>
+      <button class="day-pill" onclick="filterDay('d1', this)">D1 1/10(日)</button>
+      <button class="day-pill" onclick="filterDay('d2', this)">D2 1/11(一)</button>
+      <button class="day-pill" onclick="filterDay('d3', this)">D3 1/12(二)</button>
+      <button class="day-pill" onclick="filterDay('d4', this)">D4 1/13(三)</button>
+      <button class="day-pill" onclick="filterDay('d5', this)">D5 1/14(四)</button>
+    </div>
+
+    <div class="day-controls">
+      <span>點擊景點可展開介紹與 Google 地圖</span>
+      <button class="expand-all-btn" onclick="toggleAllSpots()">展開全部細節</button>
+    </div>
+
+    <!-- D1 -->
+    <div class="day-card" data-day="d1">
+      <div class="day-header">
+        <span class="day-badge">DAY 1｜2027/01/10（週日）</span>
+        <div class="day-title">桃園 ➔ 清邁古城文化 ➔ 清邁夜市</div>
+      </div>
+      <div class="timeline-item open">
+        <div class="spot-header" onclick="toggleSpot(this)">
+          <span class="spot-name">🌱 恩泰農場（草藥包 DIY＆餵小羊）</span>
+          <span class="chevron">▼</span>
+        </div>
+        <div class="spot-detail">
+          抵達清邁後先到農場放鬆，享用迎賓飲料與小點心，親手製作泰式按摩草藥包並與小羊互動拍照。<br>
+          <a class="map-btn" href="https://www.google.com/maps/search/?api=1&query=Ginger+Farm+Chiang+Mai" target="_blank" rel="noopener">📍 開啟 Google 地圖</a>
+        </div>
+      </div>
+      <div class="timeline-item open">
+        <div class="spot-header" onclick="toggleSpot(this)">
+          <span class="spot-name">🏛️ 蘭娜古城之旅（三王紀念像、大塔寺、水果街）<span class="tag-temple">寺廟穿搭</span></span>
+          <span class="chevron">▼</span>
+        </div>
+        <div class="spot-detail">
+          參觀清邁建城歷史地標「三王紀念像」與宏偉的「柴迪隆寺（大塔寺）」。<strong>提醒：進入大塔寺不可露肩、不可穿短於膝蓋的短褲或短裙。</strong>隨後走訪鄰近瓦洛洛市場周邊的水果街。<br>
+          <a class="map-btn" href="https://www.google.com/maps/search/?api=1&query=Wat+Chedi+Luang+Chiang+Mai" target="_blank" rel="noopener">📍 大塔寺 Google 地圖</a>
+          <a class="map-btn" href="https://www.google.com/maps/search/?api=1&query=Three+Kings+Monument+Chiang+Mai" target="_blank" rel="noopener">📍 三王紀念像地圖</a>
+        </div>
+      </div>
+      <div class="timeline-item open">
+        <div class="spot-header" onclick="toggleSpot(this)">
+          <span class="spot-name">🏮 清邁夜市（Night Bazaar）<span class="tag-free">自由覓食＆換匯</span></span>
+          <span class="chevron">▼</span>
+        </div>
+        <div class="spot-detail">
+          晚上自由逛街！建議先走到夜市旁的 <strong>Nakhonping Exchange</strong> 用台幣換泰銖，接著散步到座位寬敞的「阿努善夜市（Anusarn Market）」舒舒服服吃晚餐。<br>
+          <a class="map-btn" href="https://www.google.com/maps/search/?api=1&query=Chiang+Mai+Night+Bazaar" target="_blank" rel="noopener">📍 清邁夜市 Google 地圖</a>
+        </div>
+      </div>
+      <div class="meals-box">
+        <p><strong>🍳 早餐：</strong>機上簡餐 ｜ <strong>🥗 午餐：</strong>農場泰式有機養生餐</p>
+        <p><strong>🍜 晚餐：敬請自理（清邁夜市自由吃）</strong></p>
+        <button class="self-meal-link" onclick="jumpToFood('d1')">👉 查看 D1 夜市必吃＆換匯小抄</button>
+      </div>
+    </div>
+
+    <!-- D2 -->
+    <div class="day-card" data-day="d2">
+      <div class="day-header">
+        <span class="day-badge">DAY 2｜2027/01/11（週一）</span>
+        <div class="day-title">南奔復古火車 ➔ 百年菸廠莊園 ➔ 蘭納星巴克</div>
+      </div>
+      <div class="timeline-item">
+        <div class="spot-header" onclick="toggleSpot(this)">
+          <span class="spot-name">🚂 南奔火車之旅＆聖帕楊鑾寺<span class="tag-temple">寺廟穿搭</span></span>
+          <span class="chevron">▼</span>
+        </div>
+        <div class="spot-detail">
+          搭乘泰國特色火車前往南奔府（車程約 20–30 分鐘體驗鐵道風情），參觀融合吳哥與蘭納風格的聖帕楊鑾寺（贈送每人一杯特調咖啡）。入寺請穿著過膝下著與有袖上衣。<br>
+          <a class="map-btn" href="https://www.google.com/maps/search/?api=1&query=Wat+San+Pa+Yang+Luang+Lamphun" target="_blank" rel="noopener">📍 聖帕楊鑾寺 Google 地圖</a>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="spot-header" onclick="toggleSpot(this)">
+          <span class="spot-name">🌿 世界文化遺產菸廠園區（Kaomai Lanna）</span>
+          <span class="chevron">▼</span>
+        </div>
+        <div class="spot-detail">
+          由 1950 年代老菸葉烘乾窯改建的綠意莊園，紅磚建築爬滿藤蔓，環境清幽好走，非常適合幫媽媽拍美照。<br>
+          <a class="map-btn" href="https://www.google.com/maps/search/?api=1&query=Kaomai+Lanna+Resort+Chiang+Mai" target="_blank" rel="noopener">📍 菸廠園區 Google 地圖</a>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="spot-header" onclick="toggleSpot(this)">
+          <span class="spot-name">☕ Kad Farang Village 蘭納風星巴克</span>
+          <span class="chevron">▼</span>
+        </div>
+        <div class="spot-detail">
+          全球第一間泰北蘭納廟宇建築風格的星巴克，白牆金飾外觀極具特色，可在此買城市杯或休憩喝咖啡。<br>
+          <a class="map-btn" href="https://www.google.com/maps/search/?api=1&query=Starbucks+Kad+Farang+Village+Chiang+Mai" target="_blank" rel="noopener">📍 蘭納星巴克 Google 地圖</a>
+        </div>
+      </div>
+      <div class="meals-box">
+        <p><strong>🍳 早餐：</strong>飯店內用 ｜ <strong>🥗 午餐：</strong>菸廠園內餐廳</p>
+        <p><strong>🌲 晚餐：</strong>米其林推薦「黑森林餐廳」（森林瀑布造景餐廳，晚間微涼建議帶薄外套）</p>
+        <a class="map-btn" href="https://www.google.com/maps/search/?api=1&query=Khaomao-Khaofang+Imaginary+Jungle+Chiang+Mai" target="_blank" rel="noopener">📍 黑森林餐廳 Google 地圖</a>
+      </div>
+    </div>
+
+    <!-- D3 -->
+    <div class="day-card" data-day="d3">
+      <div class="day-header">
+        <span class="day-badge">DAY 3｜2027/01/12（週二）</span>
+        <div class="day-title">泰式廚藝手作 ➔ 素帖山雙龍寺 ➔ 尼曼商圈</div>
+      </div>
+      <div class="timeline-item">
+        <div class="spot-header" onclick="toggleSpot(this)">
+          <span class="spot-name">👩‍🍳 MAMANOI 泰式廚藝教室</span>
+          <span class="chevron">▼</span>
+        </div>
+        <div class="spot-detail">
+          在花園環境中認識香茅、南薑等泰式香料，老師一步步教學烹調道地泰菜，中午直接享用自己親手做的料理！<br>
+          <a class="map-btn" href="https://www.google.com/maps/search/?api=1&query=Mama+Noi+Thai+Cookery+School+Chiang+Mai" target="_blank" rel="noopener">📍 廚藝教室 Google 地圖</a>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="spot-header" onclick="toggleSpot(this)">
+          <span class="spot-name">🛕 素帖山雙龍寺（含立式斜坡電梯）<span class="tag-temple">寺廟＋保暖</span></span>
+          <span class="chevron">▼</span>
+        </div>
+        <div class="spot-detail">
+          清邁最神聖的金碧輝煌佛寺，安排搭乘纜車電梯上山不用辛苦爬 300 階樓梯！山上氣溫較市區低約 3–5 度，務必帶外套並遵守過膝長褲/長裙規定。<br>
+          <a class="map-btn" href="https://www.google.com/maps/search/?api=1&query=Wat+Phra+That+Doi+Suthep+Chiang+Mai" target="_blank" rel="noopener">📍 雙龍寺 Google 地圖</a>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="spot-header" onclick="toggleSpot(this)">
+          <span class="spot-name">🛍️ 尼曼商圈（One Nimman 一帶）<span class="tag-free">自由逛街＆晚餐</span></span>
+          <span class="chevron">▼</span>
+        </div>
+        <div class="spot-detail">
+          清邁最時髦的文青街區！歐風紅磚廣場「尼曼一號」與對面的「MAYA 百貨」都在此，餐廳、咖啡廳、香氛伴手禮與高評價按摩店非常集中。<br>
+          <a class="map-btn" href="https://www.google.com/maps/search/?api=1&query=One+Nimman+Chiang+Mai" target="_blank" rel="noopener">📍 One Nimman Google 地圖</a>
+        </div>
+      </div>
+      <div class="meals-box">
+        <p><strong>🍳 早餐：</strong>飯店內用 ｜ <strong>🥗 午餐：</strong>廚藝教室自製泰式料理</p>
+        <p><strong>🍜 晚餐：敬請自理（尼曼商圈自由吃）</strong></p>
+        <button class="self-meal-link" onclick="jumpToFood('d3')">👉 查看 D3 尼曼區米其林美食＆按摩推薦</button>
+      </div>
+    </div>
+
+    <!-- D4 -->
+    <div class="day-card" data-day="d4">
+      <div class="day-header">
+        <span class="day-badge">DAY 4｜2027/01/13（週三）</span>
+        <div class="day-title">大象咖啡廳 ➔ 清邁藍廟 ➔ 水雲端森林莊園</div>
+      </div>
+      <div class="timeline-item">
+        <div class="spot-header" onclick="toggleSpot(this)">
+          <span class="spot-name">🐘 北郊大象咖啡廳</span>
+          <span class="chevron">▼</span>
+        </div>
+        <div class="spot-detail">
+          在溪畔山林間喝咖啡，近距離觀賞大象悠閒散步與戲水（可自費購買香蕉籃體驗餵食大象拍照）。<br>
+          <a class="map-btn" href="https://www.google.com/maps/search/?api=1&query=Elefin+Farm+%26+Cafe+Chiang+Mai" target="_blank" rel="noopener">📍 大象咖啡廳參考地圖</a>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="spot-header" onclick="toggleSpot(this)">
+          <span class="spot-name">🔷 清邁藍廟（Wat Ban Den）<span class="tag-temple">寺廟穿搭</span></span>
+          <span class="chevron">▼</span>
+        </div>
+        <div class="spot-detail">
+          佔地廣闊、建築雕工極為華麗的寶藍色蘭納廟宇，視野開闊壯觀。同樣需注意服裝端莊（遮肩、過膝）。<br>
+          <a class="map-btn" href="https://www.google.com/maps/search/?api=1&query=Wat+Ban+Den+Chiang+Mai" target="_blank" rel="noopener">📍 清邁藍廟 Google 地圖</a>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="spot-header" onclick="toggleSpot(this)">
+          <span class="spot-name">🏖️ Pang Pao Beach 水雲端森林美學莊園</span>
+          <span class="chevron">▼</span>
+        </div>
+        <div class="spot-detail">
+          藏身山谷溪流旁的白色沙灘與森林造景莊園，傍晚點燈後氣氛浪漫，晚上直接在莊園內享用火鍋。<br>
+          <a class="map-btn" href="https://www.google.com/maps/search/?api=1&query=Pang+Pao+Beach+Chiang+Mai" target="_blank" rel="noopener">📍 水雲端莊園 Google 地圖</a>
+        </div>
+      </div>
+      <div class="meals-box">
+        <p><strong>🍳 早餐：</strong>飯店內用 ｜ <strong>🥗 午餐：</strong>釜山田園風味餐</p>
+        <p><strong>🍲 晚餐：</strong>莊園內火鍋餐（提醒：食材務必煮熟再食用）</p>
+      </div>
+    </div>
+
+    <!-- D5 -->
+    <div class="day-card" data-day="d5">
+      <div class="day-header">
+        <span class="day-badge">DAY 5｜2027/01/14（週四）</span>
+        <div class="day-title">塔佩門紅磚古城牆 ➔ 搭機返回桃園</div>
+      </div>
+      <div class="timeline-item open">
+        <div class="spot-header" onclick="toggleSpot(this)">
+          <span class="spot-name">🧱 塔佩門（Tha Phae Gate）</span>
+          <span class="chevron">▼</span>
+        </div>
+        <div class="spot-detail">
+          清邁最具代表性的古老紅磚城門，上午光線柔和，最適合在城牆前拍母女合照留念，隨後前往機場辦理登機。<br>
+          <a class="map-btn" href="https://www.google.com/maps/search/?api=1&query=Tha+Phae+Gate+Chiang+Mai" target="_blank" rel="noopener">📍 塔佩門 Google 地圖</a>
+        </div>
+      </div>
+      <div class="meals-box">
+        <p><strong>🍳 早餐：</strong>飯店內用 ｜ <strong>✈️ 午餐：</strong>機上簡餐</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- TAB 2: CHECKLIST & SIM -->
+  <section id="tab-checklist" class="tab-section">
+    <div class="progress-card">
+      <div class="progress-top">
+        <span>📋 行李＆穿搭準備進度</span>
+        <span id="progressText">0 / 21 項已完成</span>
+      </div>
+      <div class="progress-bar-bg">
+        <div class="progress-bar-fill" id="progressBar"></div>
+      </div>
+      <button class="reset-btn" onclick="resetChecklist()">重置所有勾選</button>
+    </div>
+
+    <div class="checklist-group">
+      <h3>📶 1. 泰國網卡推薦＆行前 App 準備（必看！）</h3>
+      <label class="check-item"><input type="checkbox" data-id="c5"><div class="check-text"><span class="check-label">購買泰國 AIS 原生網卡／eSIM（山區訊號最穩！）</span><span class="check-sub">D3 上雙龍寺與 D4 北郊山區 <strong>AIS 電信</strong>覆蓋率最佳。建議你用 <strong>AIS 5–7天 eSIM</strong>（掃碼即用），媽媽用 <strong>AIS 7天 15GB 實體卡</strong>（附通話費可打電話預約按摩）</span></div></label>
+      <label class="check-item"><input type="checkbox" data-id="c21"><div class="check-text"><span class="check-label">在台灣先下載並註冊 Grab ＆ Bolt 叫車 App</span><span class="check-sub">務必<strong>在台灣收得到簡訊驗證碼時先註冊好</strong>並綁定信用卡！到清邁自由時間叫車不用喊價最安全</span></div></label>
+      <label class="check-item"><input type="checkbox" data-id="c1"><div class="check-text"><span class="check-label">護照正本（效期需 6 個月以上）</span><span class="check-sub">台灣護照免簽停留 30 日；手機拍護照首頁備存，當地換錢也需看護照正本</span></div></label>
+      <label class="check-item"><input type="checkbox" data-id="c2"><div class="check-text"><span class="check-label">泰國數位入境卡（TDAC）QR Code</span><span class="check-sub">出發前 72 小時內於 <a class="inline-link" href="https://tdac.immigration.go.th/arrival-card/#/home" target="_blank" rel="noopener">TDAC 官網</a> 免費填寫（<strong>一律填英文</strong>，同信箱可幫母女一起申請，備妥航班號與飯店英文地址）</span></div></label>
+      <label class="check-item"><input type="checkbox" data-id="c3"><div class="check-text"><span class="check-label">台幣現鈔（小費＋當地換匯用）</span><span class="check-sub">每人準備台幣 1,500 元給導遊領隊小費＋乾淨無破損千元鈔到清邁換泰銖</span></div></label>
+      <label class="check-item"><input type="checkbox" data-id="c4"><div class="check-text"><span class="check-label">海外高回饋信用卡（1–2 張）</span><span class="check-sub">MAYA 百貨超市、One Nimman 專櫃、Grab 叫車皆可刷卡（單店消費滿額記得索取黃色 P.P.10 退稅單）</span></div></label>
+    </div>
+
+    <div class="checklist-group">
+      <h3>👗 2. 1 月清邁洋蔥式穿法＆4 座寺廟穿搭</h3>
+      <label class="check-item"><input type="checkbox" data-id="c6"><div class="check-text"><span class="check-label">防風保暖外套 / 針織開襟衫（必帶！）</span><span class="check-sub">1 月清邁早晚僅 14–17°C，D3 上雙龍寺與 D4 晚間莊園會冷</span></div></label>
+      <label class="check-item"><input type="checkbox" data-id="c7"><div class="check-text"><span class="check-label">短袖或薄長袖上衣（4–5 件）</span><span class="check-sub">白天太陽出來約 27–29°C，透氣棉麻材質最舒適；進寺廟需有袖遮肩</span></div></label>
+      <label class="check-item"><input type="checkbox" data-id="c8"><div class="check-text"><span class="check-label">過膝長褲 / 寬褲 / 長裙（至少 3–4 件）</span><span class="check-sub">D1 大塔寺、D2 南奔古寺、D3 雙龍寺、D4 藍廟皆嚴禁短褲、短裙與破洞牛仔褲</span></div></label>
+      <label class="check-item"><input type="checkbox" data-id="c9"><div class="check-text"><span class="check-label">好穿脫的休閒鞋＋襪子</span><span class="check-sub">進入佛寺大殿需脫鞋，穿襪子踩地板較衛生也不會冰冷</span></div></label>
+      <label class="check-item"><input type="checkbox" data-id="c10"><div class="check-text"><span class="check-label">遮陽帽、太陽眼鏡、輕薄圍巾</span><span class="check-sub">清邁 1 月乾季陽光充足且紫外線強，圍巾早晚保暖、進寺廟也可披肩</span></div></label>
+    </div>
+
+    <div class="checklist-group">
+      <h3>🧴 3. 個人盥洗＆清邁乾季必備小物</h3>
+      <label class="check-item"><input type="checkbox" data-id="c11"><div class="check-text"><span class="check-label">牙刷、牙膏、室內拖鞋、個人洗面乳與梳子</span><span class="check-sub">泰國政府環保政策，飯店不提供一次性牙刷、牙膏與拖鞋，務必自帶！</span></div></label>
+      <label class="check-item"><input type="checkbox" data-id="c12"><div class="check-text"><span class="check-label">高保濕乳液、護唇膏、防曬乳</span><span class="check-sub">清邁 1 月乾季空氣非常乾燥，長輩皮膚容易乾癢</span></div></label>
+      <label class="check-item"><input type="checkbox" data-id="c13"><div class="check-text"><span class="check-label">常備藥品（腸胃藥、止痛藥、暈車藥、OK繃）</span><span class="check-sub">D3 上雙龍寺與 D4 往北郊有山路，會暈車建議先吃藥；備腸胃藥防飲食水土不服</span></div></label>
+      <label class="check-item"><input type="checkbox" data-id="c14"><div class="check-text"><span class="check-label">隨身面紙＆濕紙巾</span><span class="check-sub">逛清邁夜市吃小吃、上部分公廁時非常實用</span></div></label>
+      <label class="check-item"><input type="checkbox" data-id="c15"><div class="check-text"><span class="check-label">防蚊液（或到當地 7-11 買粉紅瓶 Soffell）</span><span class="check-sub">D1 農場、D2 黑森林餐廳、D4 溪畔莊園傍晚蚊蟲較多</span></div></label>
+    </div>
+
+    <div class="checklist-group">
+      <h3>🔌 4. 長榮航空行李＆行動電源安全規定</h3>
+      <label class="check-item"><input type="checkbox" data-id="c16"><div class="check-text"><span class="check-label">行動電源（嚴禁託運！機上全程禁止使用或充電）</span><span class="check-sub">不可放頭頂行李櫃，須放隨身包包或前方座椅袋，且機身要有清晰 Wh 標示；起飛前 3 小時抵機場</span></div></label>
+      <label class="check-item"><input type="checkbox" data-id="c17"><div class="check-text"><span class="check-label">手機充電線＆豆腐頭（長榮託運每人 1 件 23kg）</span><span class="check-sub">泰國電壓 220V，飯店插座多可直接相容台灣兩扁插頭（勿使用多插頭延長線）</span></div></label>
+      <label class="check-item"><input type="checkbox" data-id="c18"><div class="check-text"><span class="check-label">摺疊環保購物袋（多帶 1–2 個）</span><span class="check-sub">泰國店家全面不免費提供塑膠袋，逛夜市與超市買伴手禮必備</span></div></label>
+      <label class="check-item"><input type="checkbox" data-id="c19"><div class="check-text"><span class="check-label">晴雨兩用摺疊傘</span><span class="check-sub">白天遮陽用，偶爾山區陣雨也可備用</span></div></label>
+      <label class="check-item"><input type="checkbox" data-id="c20"><div class="check-text"><span class="check-label">輕便斜背包（拉鍊款）</span><span class="check-sub">逛夜市時背在身前，貴重物品隨身攜帶勿放遊覽車上</span></div></label>
+    </div>
+  </section>
+
+  <!-- TAB 3: FOOD & MASSAGE -->
+  <section id="tab-food" class="tab-section">
+    <div class="filter-bar">
+      <button class="filter-btn active" onclick="filterPlaces('all', this)">全部推薦</button>
+      <button class="filter-btn" onclick="filterPlaces('d1', this)">D1 清邁夜市</button>
+      <button class="filter-btn" onclick="filterPlaces('d3', this)">D3 尼曼商圈</button>
+      <button class="filter-btn" onclick="filterPlaces('massage', this)">💆‍♀️ 高口碑按摩</button>
+      <button class="filter-btn" onclick="filterPlaces('shop', this)">🛍️ 伴手禮逛街</button>
+      <button class="filter-btn" onclick="filterPlaces('fav', this)">❤️ 我的收藏</button>
+    </div>
+
+    <!-- D1 Night Bazaar -->
+    <div class="place-card" data-tags="d1">
+      <div class="place-top">
+        <div class="place-title">🍢 阿努善夜市美食廣場（Anusarn Market）</div>
+        <button class="fav-btn" data-place="p1" onclick="toggleFav('p1', this)">♡ 收藏</button>
+      </div>
+      <div class="place-meta">
+        <span class="meta-pill">D1 晚餐首選</span>
+        <span class="meta-price">約 150–300 泰銖/人</span>
+      </div>
+      <div class="place-desc">位於清邁夜市南端，廣場寬敞且有大量露天桌椅，帶媽媽不用邊走邊吃。推薦現烤大頭蝦、泰式炒河粉（Pad Thai）、現切芒果糯米飯與香蕉煎餅。</div>
+      <div class="place-tip">💡 點餐時可打開「泰語手指書」秀出「不要辣」，現點現炒攤位乾淨度較高。</div>
+      <a class="map-btn" href="https://www.google.com/maps/search/?api=1&query=Anusarn+Market+Chiang+Mai" target="_blank" rel="noopener">📍 開啟 Google 地圖導航</a>
+    </div>
+
+    <div class="place-card" data-tags="d1 shop">
+      <div class="place-top">
+        <div class="place-title">💱 Nakhonping Exchange 換錢所＆夜市採買</div>
+        <button class="fav-btn" data-place="p2" onclick="toggleFav('p2', this)">♡ 收藏</button>
+      </div>
+      <div class="place-meta">
+        <span class="meta-pill">D1 晚間順路</span>
+        <span class="meta-price">營業至 22:00</span>
+      </div>
+      <div class="place-desc">位於 Loi Kroh Rd（清邁夜市旁步行 2 分鐘），台幣換泰銖匯率比機場好非常多！換完錢即可順便在夜市買透氣大象褲（約 100–150 泰銖）與手工香皂。</div>
+      <div class="place-tip">💡 提醒：換匯務必攜帶<strong>護照正本</strong>與<strong>無破損、無塗鴉的台幣千元鈔</strong>。</div>
+      <a class="map-btn" href="https://www.google.com/maps/search/?api=1&query=Nakhonping+Exchange+Loi+Kroh+Chiang+Mai" target="_blank" rel="noopener">📍 開啟 Google 地圖導航</a>
+    </div>
+
+    <!-- D3 Nimman Food -->
+    <div class="place-card" data-tags="d3">
+      <div class="place-top">
+        <div class="place-title">🥗 GINGER FARM kitchen（尼曼一號內）</div>
+        <button class="fav-btn" data-place="p3" onclick="toggleFav('p3', this)">♡ 收藏</button>
+      </div>
+      <div class="place-meta">
+        <span class="meta-pill">D3 晚餐・米其林必比登</span>
+        <span class="meta-price">約 350–500 泰銖/人</span>
+      </div>
+      <div class="place-desc">連年獲得米其林必比登推薦的質感餐廳，主打自家有機農場食材。招牌「泰北傳統拼盤（泰北香腸＋炸豬皮＋青辣椒醬）」與「脆皮豬肉」非常道地，冷氣環境舒適。</div>
+      <div class="place-tip">💡 適合帶長輩：就在 One Nimman 1 樓，座位寬敞、服務親切、可刷卡。</div>
+      <a class="map-btn" href="https://www.google.com/maps/search/?api=1&query=GINGER+FARM+kitchen+One+Nimman+Chiang+Mai" target="_blank" rel="noopener">📍 開啟 Google 地圖導航</a>
+    </div>
+
+    <div class="place-card" data-tags="d3">
+      <div class="place-top">
+        <div class="place-title">🍜 Kuakai Nimman（尼曼鐵板炒粿條）</div>
+        <button class="fav-btn" data-place="p4" onclick="toggleFav('p4', this)">♡ 收藏</button>
+      </div>
+      <div class="place-meta">
+        <span class="meta-pill">D3 晚餐・米其林推薦</span>
+        <span class="meta-price">約 80–150 泰銖/人</span>
+      </div>
+      <div class="place-desc">在地人也愛排隊的平價米其林必比登名店（營業至 20:30），招牌「鐵板雞肉炒粿條」鍋氣十足、口感香嫩不辣，也能點到泰北咖哩雞腿麵（Khao Soi）。</div>
+      <div class="place-tip">💡 建議 18:30 前抵達避開尖峰人潮，翻桌速度很快。</div>
+      <a class="map-btn" href="https://www.google.com/maps/search/?api=1&query=Kuakai+Nimman+Chiang+Mai" target="_blank" rel="noopener">📍 開啟 Google 地圖導航</a>
+    </div>
+
+    <!-- Massage -->
+    <div class="place-card" data-tags="d3 massage">
+      <div class="place-top">
+        <div class="place-title">💆‍♀️ Vintage Thai Massage 2（尼曼 5 巷）</div>
+        <button class="fav-btn" data-place="p5" onclick="toggleFav('p5', this)">♡ 收藏</button>
+      </div>
+      <div class="place-meta">
+        <span class="meta-pill">D3 尼曼區・Google 4.9 星</span>
+        <span class="meta-price">1.5 小時約 450 泰銖</span>
+      </div>
+      <div class="place-desc">近 6,000 則網友超高分好評！環境典雅乾淨、價格平實且完全不強迫推銷，按完還會奉上熱茶與米餅，非常適合走完雙龍寺後帶媽媽來放鬆雙腿。</div>
+      <div class="place-tip">💡 按完記得準備 <strong>100–200 泰銖紙鈔</strong>給按摩師小費（切勿給硬幣）。</div>
+      <a class="map-btn" href="https://www.google.com/maps/search/?api=1&query=Vintage+Thai+Massage+2+Nimman+Soi+5+Chiang+Mai" target="_blank" rel="noopener">📍 開啟 Google 地圖導航</a>
+    </div>
+
+    <div class="place-card" data-tags="d3 massage">
+      <div class="place-top">
+        <div class="place-title">✨ Let's Relax Spa（One Nimman 分店）</div>
+        <button class="fav-btn" data-place="p6" onclick="toggleFav('p6', this)">♡ 收藏</button>
+      </div>
+      <div class="place-meta">
+        <span class="meta-pill">D3 尼曼一號・連鎖精品</span>
+        <span class="meta-price">足部 45 分鐘約 550 泰銖</span>
+      </div>
+      <div class="place-desc">泰國知名連鎖高端 SPA，就在尼曼一號商場內，衛生標準極高、師傅手法穩定，療程結束後會附贈精緻的芒果糯米飯，營業至凌晨 00:00。</div>
+      <div class="place-tip">💡 可在 Klook / KKday 提前買電子券往往比現場價更優惠。</div>
+      <a class="map-btn" href="https://www.google.com/maps/search/?api=1&query=Let%27s+Relax+Spa+Chiang+Mai+One+Nimman" target="_blank" rel="noopener">📍 開啟 Google 地圖導航</a>
+    </div>
+
+    <div class="place-card" data-tags="d1 massage">
+      <div class="place-top">
+        <div class="place-title">🙏 瑪哈灣寺按摩（Wat Mahawan Massage）</div>
+        <button class="fav-btn" data-place="p7" onclick="toggleFav('p7', this)">♡ 收藏</button>
+      </div>
+      <div class="place-meta">
+        <span class="meta-pill">D1 塔佩門～夜市間・在地平價</span>
+        <span class="meta-price">1 小時約 180–250 泰銖</span>
+      </div>
+      <div class="place-desc">在地人與背包客大推的寺廟附設按摩中心，沒有華麗裝潢但師傅穴道抓得很準、價格超佛心。</div>
+      <div class="place-tip">⚠️ 注意營業時間只到 <strong>20:00</strong>，若 D1 想體驗需趁傍晚一抵達夜市區就先去按！</div>
+      <a class="map-btn" href="https://www.google.com/maps/search/?api=1&query=Wat+Mahawan+Chiang+Mai" target="_blank" rel="noopener">📍 開啟 Google 地圖導航</a>
+    </div>
+
+    <div class="place-card" data-tags="d1 massage">
+      <div class="place-top">
+        <div class="place-title">🌸 Lila Thai Massage（女子監獄更生人按摩）</div>
+        <button class="fav-btn" data-place="p8" onclick="toggleFav('p8', this)">♡ 收藏</button>
+      </div>
+      <div class="place-meta">
+        <span class="meta-pill">古城區多間分店・營業至 22:00</span>
+        <span class="meta-price">1 小時約 250–350 泰銖</span>
+      </div>
+      <div class="place-desc">清邁最具代表性的公益口碑名店（如大塔寺旁分店），技師經過專業培訓、力道溫和扎實，對長輩非常友善。</div>
+      <div class="place-tip">💡 若 D1 或 D2 晚上搭車回古城區飯店附近，可請領隊指點最近的分店位置。</div>
+      <a class="map-btn" href="https://www.google.com/maps/search/?api=1&query=Lila+Thai+Massage+Chedi+Luang+Chiang+Mai" target="_blank" rel="noopener">📍 開啟 Google 地圖導航</a>
+    </div>
+
+    <!-- Shopping -->
+    <div class="place-card" data-tags="d3 shop">
+      <div class="place-top">
+        <div class="place-title">🛒 One Nimman ＆ MAYA 百貨 B1 超市</div>
+        <button class="fav-btn" data-place="p9" onclick="toggleFav('p9', this)">♡ 收藏</button>
+      </div>
+      <div class="place-meta">
+        <span class="meta-pill">D3 伴手禮一站買齊</span>
+        <span class="meta-price">可刷卡・冷氣吹到飽</span>
+      </div>
+      <div class="place-desc">先逛 <strong>One Nimman</strong> 1 樓泰北天然香氛（Phutawan 滾珠精油、香氛包）與 2 樓冷氣室內市集，再走天橋到對面 <strong>MAYA 百貨 B1 超市（Rimping）</strong>買手標泰奶、皇家蜂蜜、小老闆海苔與芒果乾。</div>
+      <div class="place-tip">💡 伴手禮集中 D3 晚上買最省力，不用前幾天提著大包小包跑行程！</div>
+      <a class="map-btn" href="https://www.google.com/maps/search/?api=1&query=MAYA+Lifestyle+Shopping+Center+Chiang+Mai" target="_blank" rel="noopener">📍 開啟 Google 地圖導航</a>
+    </div>
+  </section>
+
+  <!-- TAB 4: THAI PHRASEBOOK -->
+  <section id="tab-thai" class="tab-section">
+    <div class="free-banner">
+      <strong>🗣️ 使用小技巧：</strong>點右上角 <strong>「🔊 聽發音」</strong> 內建雲端語音備援，任何電腦與手機免裝語音包都能直接唸出泰文；點擊字卡本體則會<strong>全螢幕放大顯示泰文</strong>，秀給泰國人看就秒懂！（女生句尾加 <strong>「卡 (Kha)」</strong> 非常親切有禮貌）
+    </div>
+
+    <div class="thai-grid">
+      <div class="thai-card" onclick="openThaiModal('你好／您好（女生禮貌版）', 'สวัสดีค่ะ', '沙瓦滴－卡（Sa-wat-dee Kha）')">
+        <div class="thai-card-top">
+          <div class="thai-meaning">👋 你好／您好</div>
+          <button type="button" class="speak-btn" onclick="speakThai(event, 'สวัสดีค่ะ', this)">🔊 聽發音</button>
+        </div>
+        <div class="thai-script">สวัสดีค่ะ</div>
+        <div class="thai-pronounce">沙瓦滴－卡</div>
+      </div>
+
+      <div class="thai-card" onclick="openThaiModal('謝謝（女生禮貌版）', 'ขอบคุณค่ะ', '考坤－卡（Khop Khun Kha）')">
+        <div class="thai-card-top">
+          <div class="thai-meaning">🙏 謝謝你</div>
+          <button type="button" class="speak-btn" onclick="speakThai(event, 'ขอบคุณค่ะ', this)">🔊 聽發音</button>
+        </div>
+        <div class="thai-script">ขอบคุณค่ะ</div>
+        <div class="thai-pronounce">考坤－卡</div>
+      </div>
+
+      <div class="thai-card" onclick="openThaiModal('非常好吃！（讚美老闆）', 'อร่อยมากค่ะ', '阿囉伊－罵－卡（A-roi Mak Kha）')">
+        <div class="thai-card-top">
+          <div class="thai-meaning">😋 非常好吃！</div>
+          <button type="button" class="speak-btn" onclick="speakThai(event, 'อร่อยมากค่ะ', this)">🔊 聽發音</button>
+        </div>
+        <div class="thai-script">อร่อยมากค่ะ</div>
+        <div class="thai-pronounce">阿囉伊－罵－卡</div>
+      </div>
+
+      <div class="thai-card" onclick="openThaiModal('不要辣（點餐必備）', 'ไม่เผ็ดค่ะ', '賣－佩－卡（Mai Phet Kha）')">
+        <div class="thai-card-top">
+          <div class="thai-meaning">🌶️ 不要辣</div>
+          <button type="button" class="speak-btn" onclick="speakThai(event, 'ไม่เผ็ดค่ะ', this)">🔊 聽發音</button>
+        </div>
+        <div class="thai-script">ไม่เผ็ดค่ะ</div>
+        <div class="thai-pronounce">賣－佩－卡</div>
+      </div>
+
+      <div class="thai-card" onclick="openThaiModal('微辣／一點點辣就好', 'เผ็ดน้อยค่ะ', '佩－諾伊－卡（Phet Noi Kha）')">
+        <div class="thai-card-top">
+          <div class="thai-meaning">🌶️ 一點點辣就好</div>
+          <button type="button" class="speak-btn" onclick="speakThai(event, 'เผ็ดน้อยค่ะ', this)">🔊 聽發音</button>
+        </div>
+        <div class="thai-script">เผ็ดน้อยค่ะ</div>
+        <div class="thai-pronounce">佩－諾伊－卡</div>
+      </div>
+
+      <div class="thai-card" onclick="openThaiModal('少冰（買泰奶、飲料用）', 'น้ำแข็งน้อยค่ะ', '南坎－諾伊－卡（Nam Khaeng Noi Kha）')">
+        <div class="thai-card-top">
+          <div class="thai-meaning">🧊 少冰</div>
+          <button type="button" class="speak-btn" onclick="speakThai(event, 'น้ำแข็งน้อยค่ะ', this)">🔊 聽發音</button>
+        </div>
+        <div class="thai-script">น้ำแข็งน้อยค่ะ</div>
+        <div class="thai-pronounce">南坎－諾伊－卡</div>
+      </div>
+
+      <div class="thai-card" onclick="openThaiModal('少糖（買泰奶、飲料減甜必備）', 'หวานน้อยค่ะ', '完－諾伊－卡（Wan Noi Kha）')">
+        <div class="thai-card-top">
+          <div class="thai-meaning">🧋 少糖</div>
+          <button type="button" class="speak-btn" onclick="speakThai(event, 'หวานน้อยค่ะ', this)">🔊 聽發音</button>
+        </div>
+        <div class="thai-script">หวานน้อยค่ะ</div>
+        <div class="thai-pronounce">完－諾伊－卡</div>
+      </div>
+
+      <div class="thai-card" onclick="openThaiModal('請問洗手間在哪裡？', 'ห้องน้ำอยู่ที่ไหนคะ', '宏南－有－替奈－卡（Hong Nam Yu Thi Nai Kha）')">
+        <div class="thai-card-top">
+          <div class="thai-meaning">🚻 洗手間在哪裡？</div>
+          <button type="button" class="speak-btn" onclick="speakThai(event, 'ห้องน้ำอยู่ที่ไหนคะ', this)">🔊 聽發音</button>
+        </div>
+        <div class="thai-script">ห้องน้ำอยู่ที่ไหนคะ</div>
+        <div class="thai-pronounce">宏南－有－替奈－卡</div>
+      </div>
+
+      <div class="thai-card" onclick="openThaiModal('這個多少錢？', 'อันนี้เท่าไหร่คะ', '安妮－討來－卡（An Nee Thao Rai Kha）')">
+        <div class="thai-card-top">
+          <div class="thai-meaning">💰 這個多少錢？</div>
+          <button type="button" class="speak-btn" onclick="speakThai(event, 'อันนี้เท่าไหร่คะ', this)">🔊 聽發音</button>
+        </div>
+        <div class="thai-script">อันนี้เท่าไหร่คะ</div>
+        <div class="thai-pronounce">安妮－討來－卡</div>
+      </div>
+
+      <div class="thai-card" onclick="openThaiModal('按摩時：輕一點（太痛了）', 'เบาๆ หน่อยค่ะ', '包包－諾伊－卡（Bao Bao Noi Kha）')">
+        <div class="thai-card-top">
+          <div class="thai-meaning">💆‍♀️ 按摩：請輕一點</div>
+          <button type="button" class="speak-btn" onclick="speakThai(event, 'เบาๆ หน่อยค่ะ', this)">🔊 聽發音</button>
+        </div>
+        <div class="thai-script">เบาๆ หน่อยค่ะ</div>
+        <div class="thai-pronounce">包包－諾伊－卡</div>
+      </div>
+
+      <div class="thai-card" onclick="openThaiModal('可以幫我們拍張照嗎？', 'ช่วยถ่ายรูปให้หน่อยได้ไหมคะ', 'ช่วย－泰路－海諾伊－代買－卡')">
+        <div class="thai-card-top">
+          <div class="thai-meaning">📸 可以幫我們拍照嗎？</div>
+          <button type="button" class="speak-btn" onclick="speakThai(event, 'ช่วยถ่ายรูปให้หน่อยได้ไหมคะ', this)">🔊 聽發音</button>
+        </div>
+        <div class="thai-script">ช่วยถ่ายรูปให้หน่อยได้ไหมคะ</div>
+        <div class="thai-pronounce">ช่วย－泰路－海諾伊－代買－卡</div>
+      </div>
+
+      <div class="thai-card" onclick="openThaiModal('不好意思／借過一下', 'ขอโทษค่ะ', '考透－卡（Kho Thot Kha）')">
+        <div class="thai-card-top">
+          <div class="thai-meaning">🙇‍♀️ 不好意思／借過</div>
+          <button type="button" class="speak-btn" onclick="speakThai(event, 'ขอโทษค่ะ', this)">🔊 聽發音</button>
+        </div>
+        <div class="thai-script">ขอโทษค่ะ</div>
+        <div class="thai-pronounce">考透－卡</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TAB 5: EXCHANGE, TRANSPORT, TIPS & TABOOS -->
+  <section id="tab-guide" class="tab-section">
+    <div class="info-card">
+      <h3>🚕 清邁自由時間叫車＆交通指南</h3>
+      <p style="font-size:0.93em; margin-bottom:8px;">清邁沒有捷運，晚上從夜市或尼曼商圈回飯店時，<strong>帶媽媽強烈建議直接用 App 叫汽車</strong>（車資固定透明、有冷氣、不用在路邊跟雙條車喊價）：</p>
+      <ul class="info-list">
+        <li><strong>首選 Grab App（車最多最快）：</strong>類似台灣 Uber，支援綁定台灣信用卡自動扣款或付泰銖現金。</li>
+        <li><strong>備案 Bolt App（常更便宜）：</strong>車資通常比 Grab 便宜 10%–20%，且內建<strong>聊天自動翻譯</strong>（打中文會自動翻泰文給司機）。</li>
+        <li><strong>重要提醒：</strong>① <strong>務必在台灣就先下載並完成手機簡訊驗證註冊</strong>；② 切勿自己租機車（清邁靠左行駛且圓環單行道多）；③ 過馬路請牽好媽媽、<strong>先看右邊再看左邊</strong>。</li>
+      </ul>
+    </div>
+
+    <div class="info-card">
+      <h3>💱 台幣 ⇄ 泰銖即時試算（目前約 1 : 1.02）</h3>
+      <p style="font-size:0.92em; color:var(--text-muted);">目前台幣與泰銖接近 <strong>1：1</strong>，逛街看標價可以直接當台幣心算！</p>
+      <div class="calc-box">
+        <label for="thbInput"><strong>輸入泰銖金額（THB）：</strong></label>
+        <div class="calc-row">
+          <input type="number" id="thbInput" class="calc-input" value="350" oninput="calcTWD()" />
+          <span>泰銖 ≈ <strong id="twdOutput" style="color:var(--forest-green); font-size:1.2em;">342</strong> 台幣</span>
+        </div>
+      </div>
+
+      <h4 style="margin-top:16px; color:var(--teak-brown);">💵 泰國給小費行情表（實質必給 vs. 視情況）</h4>
+      <table class="budget-table">
+        <thead>
+          <tr>
+            <th>項目</th>
+            <th>性質</th>
+            <th>建議金額與說明</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>領隊＋導遊＋司機</strong></td>
+            <td><strong>一定要給</strong></td>
+            <td><strong>台幣 300 元／人／天</strong>（5 天共 <strong>NT$1,500</strong>，最後一天交給領隊）</td>
+          </tr>
+          <tr>
+            <td><strong>泰式按摩／SPA</strong></td>
+            <td><strong>基本必給</strong></td>
+            <td><strong>100–200 泰銖／人</strong>（平價店給 100 銖、精品 SPA 給 150–200 銖）</td>
+          </tr>
+          <tr>
+            <td><strong>飯店床頭小費</strong></td>
+            <td><strong>建議要給</strong></td>
+            <td><strong>20–50 泰銖／房／天</strong>（連住 4 晚，每天早上出門前放枕頭上）</td>
+          </tr>
+          <tr>
+            <td><strong>飯店行李員</strong></td>
+            <td>有服務才給</td>
+            <td><strong>20 泰銖／件</strong>（有專人幫忙推行李進房間才需給）</td>
+          </tr>
+          <tr style="background:#F7F5EE;">
+            <td><strong>建議換匯總額</strong></td>
+            <td><strong>每人約 5,000–7,000 泰銖</strong></td>
+            <td><strong>台灣銀行先換 3,500 泰銖</strong>（多換 20 銖與 100 銖小鈔），其餘帶台幣到 D1 夜市換</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <div class="tip-taboo-box">
+        <h4>🚫 給小費 4 大禁忌（千萬別踩雷！）</h4>
+        <ul class="info-list" style="margin-bottom:0;">
+          <li><strong>絕對不能給「硬幣」：</strong>泰國人認為硬幣是給乞丐的，拿硬幣當小費是極大的侮辱，<strong>務必給紙鈔</strong>（最小面額為 20 泰銖）。</li>
+          <li><strong>紙鈔不可揉皺折太小：</strong>泰銖印有泰王肖像，遞小費時應將紙鈔攤平、禮貌交給對方。</li>
+          <li><strong>床頭小費勿放雜物旁：</strong>一定要放在<strong>枕頭上或床頭櫃正中央</strong>；若放在眼鏡或零食旁，房務人員會以為是客人遺落的錢而不敢拿。</li>
+          <li><strong>不想付費勿對表演者舉相機：</strong>在夜市或景點與街頭藝人、人妖秀或大象拍照（約 100–150 銖／人），只要拍照就會被索取小費。</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="alert-card">
+      <h3>⚠️ 泰國文化禁忌＆行前必知紅線</h3>
+      <ul class="info-list">
+        <li><strong>氣候數據校正（重要！）：</strong>旅行社公版資料寫清邁 1 月低溫 28°C 是<strong>錯誤的</strong>！清邁 1 月涼季白天約 27–29°C，但<strong>清晨、夜晚及 D3 上雙龍寺僅 14–17°C</strong>，早晚溫差逾 12 度，務必帶防風保暖外套。</li>
+        <li><strong>女性不可碰觸僧侶：</strong>在寺廟或街上遇到穿著橘色袈裟的和尚，<strong>女生務必保持距離、不可碰觸到和尚身體或衣物</strong>，也不可直接遞東西給和尚。</li>
+        <li><strong>不摸頭、不用腳指物：</strong>泰國人認為頭頂神聖、腳底污穢，切勿摸當地人或小孩的頭，也不要用腳指商品或跨過地上的物品。</li>
+        <li><strong>過馬路先看右邊：</strong>泰國車輛<strong>靠左行駛</strong>（與台灣相反），D1 夜市與 D3 尼曼商圈過馬路請先看右再看左。</li>
+        <li><strong>全面禁止大麻商品：</strong>泰國已全面禁止娛樂用大麻買賣與吸食，夜市或街邊看到綠色大麻葉圖案的飲料、軟糖或保養品，<strong>千萬不要購買或嘗試</strong>。</li>
+      </ul>
+    </div>
+
+    <div class="info-card">
+      <h3>ℹ️ 飯店使用、退稅與緊急聯絡</h3>
+      <ul class="info-list">
+        <li><strong>時差與電壓：</strong>比台灣<strong>慢 1 小時</strong>（台灣 09:00 ＝ 泰國 08:00）；電壓 220V，手機充電器可直接插。</li>
+        <li><strong>飲水與飯店設備：</strong>水龍頭水不可生飲；房內電熱水壺<strong>只能煮白開水</strong>（不可放茶葉、咖啡粉或煮泡麵）；房內禁菸，冰箱飲料與吧台零食需付費；團體合菜餐廳飲料需另外單點。</li>
+        <li><strong>機場退稅流程（退稅約 4%–7%）：</strong>在百貨單日消費達退稅門檻，索取黃色 <strong>P.P.10 退稅單</strong>，於清邁機場<strong>託運行李前</strong>持護照、單據與商品至海關蓋章，過安檢後再到免稅店領款。</li>
+        <li><strong>緊急聯絡方式：</strong>
+          <br>・泰國觀光警察專線：<strong>1155</strong>（有中文服務）
+          <br>・駐泰國代表處急難救助 LINE：<strong>Taiwan119</strong>
+          <br>・駐泰國代表處 24 小時緊急電話：<strong>+66-81-666-4006</strong>
+        </li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<!-- Fullscreen Thai Modal -->
+<div class="thai-modal" id="thaiModal" onclick="closeThaiModal(event)">
+  <div class="thai-modal-box">
+    <div class="thai-modal-meaning" id="modalMeaning"></div>
+    <div class="thai-modal-script" id="modalScript"></div>
+    <div class="thai-modal-pronounce" id="modalPronounce"></div>
+    <div class="modal-btn-row">
+      <button type="button" class="modal-speak-btn" id="modalSpeakBtn" onclick="speakModalThai(event)">🔊 播放泰文語音</button>
+      <button type="button" class="close-modal-btn" onclick="document.getElementById('thaiModal').classList.remove('active')">關閉字卡</button>
+    </div>
+  </div>
+</div>
+
+<script>
+  // Elder Mode
+  function toggleElderMode() {
+    document.body.classList.toggle('elder-mode');
+    const isElder = document.body.classList.contains('elder-mode');
+    localStorage.setItem('cm_elder_mode', isElder ? '1' : '0');
+    document.getElementById('fontToggleBtn').textContent = isElder ? '🔎 恢復標準字體' : '🔍 切換長輩大字';
+  }
+
+  // Main Tabs
+  function switchMainTab(tabName, btn) {
+    document.querySelectorAll('.tab-section').forEach(sec => sec.classList.remove('active'));
+    document.querySelectorAll('.nav-btn').forEach(b => b.classList.remove('active'));
+    document.getElementById('tab-' + tabName).classList.add('active');
+    btn.classList.add('active');
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  }
+
+  // Trip Memo Card (Hotel & Flight Info)
+  function toggleMemoCard() {
+    document.getElementById('memoCard').classList.toggle('open');
+  }
+
+  function loadMemo() {
+    const data = JSON.parse(localStorage.getItem('cm_trip_memo_v1') || '{}');
+    if (data.hotel) document.getElementById('memoHotel').value = data.hotel;
+    if (data.leader) document.getElementById('memoLeader').value = data.leader;
+    if (data.address) document.getElementById('memoAddress').value = data.address;
+    if (data.flightOut) document.getElementById('memoFlightOut').value = data.flightOut;
+    if (data.flightIn) document.getElementById('memoFlightIn').value = data.flightIn;
+    if (data.hotel || data.address) {
+      document.getElementById('memoCard').classList.add('open');
+    }
+  }
+
+  function saveMemo() {
+    const data = {
+      hotel: document.getElementById('memoHotel').value.trim(),
+      leader: document.getElementById('memoLeader').value.trim(),
+      address: document.getElementById('memoAddress').value.trim(),
+      flightOut: document.getElementById('memoFlightOut').value.trim(),
+      flightIn: document.getElementById('memoFlightIn').value.trim()
+    };
+    localStorage.setItem('cm_trip_memo_v1', JSON.stringify(data));
+    const statusEl = document.getElementById('memoStatus');
+    statusEl.textContent = '✅ 已儲存至手機瀏覽器！';
+    setTimeout(() => { statusEl.textContent = ''; }, 3000);
+  }
+
+  // Filter Day
+  function filterDay(day, btn) {
+    document.querySelectorAll('.day-pill').forEach(p => p.classList.remove('active'));
+    btn.classList.add('active');
+    document.querySelectorAll('.day-card').forEach(card => {
+      if (day === 'all' || card.dataset.day === day) {
+        card.classList.remove('hidden-day');
+      } else {
+        card.classList.add('hidden-day');
+      }
+    });
+  }
+
+  // Toggle Single Spot
+  function toggleSpot(headerEl) {
+    headerEl.parentElement.classList.toggle('open');
+  }
+
+  // Expand / Collapse All Spots
+  let allExpanded = false;
+  function toggleAllSpots() {
+    allExpanded = !allExpanded;
+    document.querySelectorAll('.timeline-item').forEach(item => {
+      if (allExpanded) item.classList.add('open');
+      else item.classList.remove('open');
+    });
+    document.querySelector('.expand-all-btn').textContent = allExpanded ? '收合全部細節' : '展開全部細節';
+  }
+
+  // Jump from Itinerary to Food Filter
+  function jumpToFood(tag) {
+    const foodNavBtn = document.querySelectorAll('.nav-btn')[2];
+    switchMainTab('food', foodNavBtn);
+    const targetFilter = Array.from(document.querySelectorAll('.filter-btn')).find(b => b.getAttribute('onclick').includes("'" + tag + "'"));
+    if (targetFilter) filterPlaces(tag, targetFilter);
+  }
+
+  // Checklist Logic with localStorage
+  function initChecklist() {
+    const saved = JSON.parse(localStorage.getItem('cm_checklist_v2') || '{}');
+    const boxes = document.querySelectorAll('.check-item input[type="checkbox"]');
+    boxes.forEach(box => {
+      const id = box.dataset.id;
+      if (saved[id]) {
+        box.checked = true;
+        box.closest('.check-item').classList.add('checked');
+      }
+      box.addEventListener('change', () => {
+        saved[id] = box.checked;
+        localStorage.setItem('cm_checklist_v2', JSON.stringify(saved));
+        box.closest('.check-item').classList.toggle('checked', box.checked);
+        updateProgress();
+      });
+    });
+    updateProgress();
+  }
+
+  function updateProgress() {
+    const boxes = document.querySelectorAll('.check-item input[type="checkbox"]');
+    const checkedCount = Array.from(boxes).filter(b => b.checked).length;
+    const total = boxes.length;
+    document.getElementById('progressText').textContent = `${checkedCount} / ${total} 項已完成`;
+    document.getElementById('progressBar').style.width = `${Math.round((checkedCount / total) * 100)}%`;
+  }
+
+  function resetChecklist() {
+    if (!confirm('確定要清除所有行李勾選紀錄嗎？')) return;
+    localStorage.removeItem('cm_checklist_v2');
+    document.querySelectorAll('.check-item input[type="checkbox"]').forEach(box => {
+      box.checked = false;
+      box.closest('.check-item').classList.remove('checked');
+    });
+    updateProgress();
+  }
+
+  // Favorites & Food Filter
+  let savedFavs = JSON.parse(localStorage.getItem('cm_favs_v1') || '[]');
+  let currentPlaceFilter = 'all';
+
+  function initFavs() {
+    document.querySelectorAll('.fav-btn').forEach(btn => {
+      const pid = btn.dataset.place;
+      if (savedFavs.includes(pid)) {
+        btn.classList.add('saved');
+        btn.textContent = '♥ 已收藏';
+      }
+    });
+  }
+
+  function toggleFav(pid, btn) {
+    if (savedFavs.includes(pid)) {
+      savedFavs = savedFavs.filter(id => id !== pid);
+      btn.classList.remove('saved');
+      btn.textContent = '♡ 收藏';
+    } else {
+      savedFavs.push(pid);
+      btn.classList.add('saved');
+      btn.textContent = '♥ 已收藏';
+    }
+    localStorage.setItem('cm_favs_v1', JSON.stringify(savedFavs));
+    if (currentPlaceFilter === 'fav') applyPlaceFilter();
+  }
+
+  function filterPlaces(tag, btn) {
+    currentPlaceFilter = tag;
+    document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    applyPlaceFilter();
+  }
+
+  function applyPlaceFilter() {
+    document.querySelectorAll('.place-card').forEach(card => {
+      const tags = card.dataset.tags.split(' ');
+      const pid = card.querySelector('.fav-btn').dataset.place;
+      if (currentPlaceFilter === 'all') {
+        card.classList.remove('hidden-place');
+      } else if (currentPlaceFilter === 'fav') {
+        card.classList.toggle('hidden-place', !savedFavs.includes(pid));
+      } else {
+        card.classList.toggle('hidden-place', !tags.includes(currentPlaceFilter));
+      }
+    });
+  }
+
+  // Dual-Engine Thai TTS (1. Local th-TH Voice -> 2. Cloud Audio Fallback)
+  let currentModalThai = '';
+  let activeCloudAudio = null;
+
+  function resetSpeakButtons() {
+    document.querySelectorAll('.speak-btn').forEach(b => {
+      b.classList.remove('speaking');
+      b.textContent = '🔊 聽發音';
+    });
+    const modalBtn = document.getElementById('modalSpeakBtn');
+    if (modalBtn) {
+      modalBtn.textContent = '🔊 播放泰文語音';
+    }
+  }
+
+  function playCloudThaiAudio(text, btnEl) {
+    if (activeCloudAudio) {
+      activeCloudAudio.pause();
+      activeCloudAudio = null;
+    }
+    const encoded = encodeURIComponent(text);
+    const endpoints = [
+      `https://translate.google.com/translate_tts?ie=UTF-8&q=${encoded}&tl=th&client=tw-ob`,
+      `https://dict.youdao.com/dictvoice?audio=${encoded}&le=th`
+    ];
+
+    let idx = 0;
+    const tryNextEndpoint = () => {
+      if (idx >= endpoints.length) {
+        resetSpeakButtons();
+        alert('目前網路環境阻擋了線上語音串流，請確認網路連線或使用手機開啟此網頁。');
+        return;
+      }
+      const audio = new Audio();
+      audio.referrerPolicy = 'no-referrer';
+      audio.src = endpoints[idx++];
+      activeCloudAudio = audio;
+
+      if (btnEl) {
+        btnEl.classList.add('speaking');
+        btnEl.textContent = '⏳ 載入中';
+      }
+
+      audio.onplaying = () => {
+        if (btnEl) btnEl.textContent = '🔊 播放中...';
+      };
+      audio.onended = () => {
+        resetSpeakButtons();
+      };
+      audio.onerror = () => {
+        tryNextEndpoint();
+      };
+      audio.play().catch(() => {
+        tryNextEndpoint();
+      });
+    };
+
+    tryNextEndpoint();
+  }
+
+  function speakThai(e, text, btnEl) {
+    if (e) e.stopPropagation();
+    resetSpeakButtons();
+    if ('speechSynthesis' in window) window.speechSynthesis.cancel();
+    if (activeCloudAudio) {
+      activeCloudAudio.pause();
+      activeCloudAudio = null;
+    }
+
+    const voices = ('speechSynthesis' in window) ? window.speechSynthesis.getVoices() : [];
+    const thaiVoice = voices.find(v => v.lang && v.lang.toLowerCase().includes('th'));
+
+    if ('speechSynthesis' in window && thaiVoice) {
+      const utter = new SpeechSynthesisUtterance(text);
+      utter.lang = 'th-TH';
+      utter.voice = thaiVoice;
+      utter.rate = 0.88;
+
+      if (btnEl) {
+        btnEl.classList.add('speaking');
+        btnEl.textContent = '🔊 播放中...';
+      }
+      utter.onend = () => resetSpeakButtons();
+      utter.onerror = () => playCloudThaiAudio(text, btnEl);
+      window.speechSynthesis.speak(utter);
+    } else {
+      playCloudThaiAudio(text, btnEl);
+    }
+  }
+
+  function speakModalThai(e) {
+    const modalBtn = document.getElementById('modalSpeakBtn');
+    if (currentModalThai) speakThai(e, currentModalThai, modalBtn);
+  }
+
+  // Thai Modal
+  function openThaiModal(meaning, script, pronounce) {
+    currentModalThai = script;
+    document.getElementById('modalMeaning').textContent = meaning;
+    document.getElementById('modalScript').textContent = script;
+    document.getElementById('modalPronounce').textContent = pronounce;
+    document.getElementById('thaiModal').classList.add('active');
+  }
+
+  function closeThaiModal(e) {
+    if (e.target.id === 'thaiModal') {
+      document.getElementById('thaiModal').classList.remove('active');
+    }
+  }
+
+  // Currency Calculator (1 TWD ≈ 1.024 THB => 1 THB ≈ 0.976 TWD)
+  function calcTWD() {
+    const thb = parseFloat(document.getElementById('thbInput').value) || 0;
+    const twd = Math.round(thb / 1.024);
+    document.getElementById('twdOutput').textContent = twd.toLocaleString();
+  }
+
+  // Init on load
+  window.addEventListener('DOMContentLoaded', () => {
+    if (localStorage.getItem('cm_elder_mode') === '1') {
+      document.body.classList.add('elder-mode');
+      document.getElementById('fontToggleBtn').textContent = '🔎 恢復標準字體';
+    }
+    if ('speechSynthesis' in window) {
+      window.speechSynthesis.getVoices();
+      window.speechSynthesis.onvoiceschanged = () => window.speechSynthesis.getVoices();
+    }
+    loadMemo();
+    initChecklist();
+    initFavs();
+  });
+</script>
+</body>
+</html>
